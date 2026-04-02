@@ -18,7 +18,7 @@ contract ComplianceTest is Test {
     address public alice = address(0x123);
     address public admin = address(0x456);
 
-    function setUp() public {
+    function setUp() public virtual {
         vm.startPrank(admin);
         
         // Deploy dos componentes T-REX
