@@ -1,1 +1,3 @@
-forge-std/=lib/forge-std/src/
+@openzeppelin/=lib/openzeppelin-contracts/contracts/
+@onchainid/=lib/solidity/contracts/
+@trex/=lib/T-REX/contracts/
