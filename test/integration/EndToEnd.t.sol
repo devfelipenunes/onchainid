@@ -10,7 +10,7 @@ contract EndToEndTest is ComplianceTest {
     uint256 public issuerSignerPk = 0xabc123;
     address public issuerSigner;
 
-    function setUp() public override {
+    function setUp() public virtual override {
         super.setUp();
         issuerSigner = vm.addr(issuerSignerPk);
         
